@@ -15,6 +15,8 @@
     cmatrix
     fastfetch
 
+    youtube-dl
+
     # Computershit
     cameractrls
     brightnessctl

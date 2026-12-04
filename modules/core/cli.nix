@@ -15,7 +15,7 @@
     cmatrix
     fastfetch
 
-    youtube-dl
+    yt-dlp
 
     # Computershit
     cameractrls

@@ -9,7 +9,7 @@
           cd ~/nix-config
           git add .
           git commit -m "$1 - rebuildplus auto rebuild"
-          echo "...adding, commiting and pushing to github ---------------------"
+          echo "...adding, commiting and pushing $1 to github ---------------------"
           git push
           echo "...sudo nixos-rebuild switch --flake .#T14 ---------------------"
           sudo nixos-rebuild switch --flake .#T14

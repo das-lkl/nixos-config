@@ -69,7 +69,7 @@
     services.desktopManager.gnome.enable = true; # Nur als Fallback, falls du doch mal einen Desktop im Gaming-Modus brauchst
     
     # Hintergrunddienste killen
-    services.printing.enable = lib.mkForce false;
+    # services.printing.enable = lib.mkForce false;
     # hardware.bluetooth.enable = lib.mkForce false; # BT-Controller
   };
 

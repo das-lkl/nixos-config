@@ -4,6 +4,7 @@
   home.packages = with pkgs; [
     telegram-desktop
     signal-desktop
-    discord
+    discord-canary
+    # discord
   ];
 }

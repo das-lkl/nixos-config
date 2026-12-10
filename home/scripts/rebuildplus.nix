@@ -31,12 +31,14 @@
       sudo nixos-rebuild switch --flake .#T14
       cd ~
 
-      if pgrep -f "[.]zen_wrapper" > /dev/null; then
-        echo "...restarting .zen_wrapper ---------------------"
-        pkill -f "[.]zen_wrapper" || true
-        sleep 1
-        nohup .zen_wrapper > /dev/null 2>&1 &
-      fi
+      
     '')
   ];
 }
+
+# if pgrep -f "[.]zen_wrapper" > /dev/null; then
+#         echo "...restarting .zen_wrapper ---------------------"
+#         pkill -f "[.]zen_wrapper" || true
+#         sleep 1
+#         nohup .zen_wrapper > /dev/null 2>&1 &
+#       fi

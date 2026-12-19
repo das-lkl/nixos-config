@@ -1,4 +1,4 @@
-{ pkgs ? import <nixpkgs> {} }:
+{ pkgs ? import <nixpkgs> {}, lib ? pkgs.lib, ... }:
 
 let
   pythonEnv = pkgs.python3.withPackages (ps: with ps; [
